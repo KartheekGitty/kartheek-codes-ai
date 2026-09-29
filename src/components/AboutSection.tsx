@@ -22,7 +22,7 @@ const AboutSection = () => (
         <div className="grid md:grid-cols-2 gap-10 items-start">
           <div className="space-y-4 text-muted-foreground leading-relaxed">
             <p>
-              I am an aspiring full stack web developer and a passionate 3rd-year B.Tech Computer Science and Engineering student at Lovely Professional University. I am eager to solve real-world problems using technical skills and AI-driven solutions.
+              I am an aspiring full stack web developer and a passionate 4th-year B.Tech Computer Science and Engineering student at Lovely Professional University. I am eager to solve real-world problems using technical skills and AI-driven solutions.
             </p>
             <p>
               I am dedicated to building impactful, user-friendly applications that help prevent others from facing the same challenges again. As a fresher, I am highly motivated to learn and grow through internships, freelance opportunities, and practical industry experience.

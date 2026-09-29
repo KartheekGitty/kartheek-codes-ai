@@ -4,7 +4,7 @@ import { ArrowDown, FileDown, Mail } from "lucide-react";
 
 const titles = [
   "Aspiring Full Stack Web Developer",
-  "3rd Year B.Tech CSE Student",
+  "4th Year B.Tech CSE Student",
   "Problem Solver & Tech Enthusiast",
 ];
 

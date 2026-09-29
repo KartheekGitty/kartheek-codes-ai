@@ -10,7 +10,7 @@ const items = [
   {
     icon: BookOpen,
     title: "DSA Training — LPU Skill Development",
-    desc: "Completed 2-month training in Fundamentals of Data Structures & Algorithms using C++.",
+    desc: "Completed training in Fundamentals of Data Structures & Algorithms using C++ (July 2025).",
   },
   {
     icon: Briefcase,
