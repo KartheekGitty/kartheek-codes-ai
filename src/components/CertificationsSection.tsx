@@ -2,14 +2,10 @@ import { motion } from "framer-motion";
 import { BadgeCheck } from "lucide-react";
 
 const certifications = [
-  { title: "AI Essentials for Beginners", issuer: "Udemy" },
-  { title: "Language Principles & Finite Automata Theory", issuer: "Infosys" },
-  { title: "ChatGPT-4 Prompt Engineering: Generative AI & LLM", issuer: "Infosys" },
-  { title: "Master Generative AI & Generative AI Tools", issuer: "Udemy" },
-  { title: "Built Generative AI Apps & Solutions with No-Code Tools", issuer: "Udemy" },
-  { title: "Bits and Bytes of Computer Networking", issuer: "Google" },
-  { title: "Android App Development for Beginners", issuer: "Simplilearn" },
-  { title: "Full Stack Developer Course", issuer: "Simplilearn" },
+  { title: "Full Stack Developer Course", issuer: "SimpliLearn · April 2026" },
+  { title: "Oracle Data Platform Foundations Associate", issuer: "Oracle · April 2026" },
+  { title: "Prompt Engineering", issuer: "Infosys · August 2025" },
+  { title: "Java", issuer: "HackerRank · June 2025" },
 ];
 
 const CertificationsSection = () => (

@@ -12,18 +12,18 @@ const projects = [
   },
   {
     title: "University Events Calendar",
-    date: "December 2025",
+    date: "October 2025 – December 2025",
     description:
       "Developed a responsive full-stack event management platform for students to view, manage, and plan campus activities. Designed an intuitive UI ensuring smooth navigation and enhanced user experience.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    tech: ["HTML", "CSS", "JavaScript", "React.js", "Node.js"],
     github: "https://github.com/KartheekGitty/Gmail-Productivity-Analyzer",
   },
   {
     title: "Port Mate: Professional Portfolio Builder for Developers",
-    date: "May 2026",
+    date: "April 2026 – May 2026",
     description:
-      "Engineered a full-stack platform enabling professionals to present achievements, technical expertise, and personal details through adaptable layouts. Crafted an interactive React interface with modular sections for showcasing work samples, integrated seamlessly with a Laravel-powered backend. Designed and deployed RESTful services to handle portfolio data, ensuring efficient retrieval and smooth scalability. Elevated usability by adding responsive views and external project linking.",
-    tech: ["React.js", "Laravel", "PHP", "MySQL", "REST API", "Tailwind CSS"],
+      "Built a dynamic portfolio creation platform that enables professionals to showcase their skills, accomplishments and experience through customizable portfolio layouts. Developed an interactive React.js interface with flexible sections for displaying projects, certifications and personal information in an organised manner. Connected the frontend with a Laravel-powered backend to ensure reliable data processing, smooth content management and efficient performance. Improved user convenience by introducing responsive web design, resume download support and quick access to external project links.",
+    tech: ["React.js", "Laravel", "PHP", "Blade", "JavaScript", "CSS", "MySQL"],
     github: "https://github.com/KartheekGitty/PortMate",
     live: "https://portmate.vercel.app",
   },

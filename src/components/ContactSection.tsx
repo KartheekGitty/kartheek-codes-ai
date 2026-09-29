@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Code2, Send } from "lucide-react";
+import { Github, Linkedin, Mail, Phone, Code2, Send } from "lucide-react";
 
 const socials = [
   { icon: Github, label: "GitHub", href: "https://github.com/KartheekGitty" },
   { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/bendamuri-kartheek07" },
   { icon: Mail, label: "Email", href: "mailto:kartheekbendamuri79121@gmail.com" },
+  { icon: Phone, label: "+91-9398794194", href: "tel:+919398794194" },
   { icon: Code2, label: "LeetCode", href: "https://leetcode.com/" },
 ];
 
