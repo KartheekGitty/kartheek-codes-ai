@@ -11,19 +11,19 @@ const projects = [
     github: "https://github.com/KartheekGitty/HTMLproject/blob/main/agri-trek.zip",
   },
   {
-    title: "University Events Calendar",
+    title: "Gmail Productivity Analyzer",
     date: "October 2025 – December 2025",
     description:
-      "Developed a responsive full-stack event management platform for students to view, manage, and plan campus activities. Designed an intuitive UI ensuring smooth navigation and enhanced user experience.",
-    tech: ["HTML", "CSS", "JavaScript", "React.js", "Node.js"],
+      "Built a full-stack analytics dashboard that measures email and meeting productivity using Google OAuth 2.0, the Gmail API, and Google Calendar API. Its Node.js and Express.js backend provides 13 REST endpoints for authentication, synchronization, and analytics, with MongoDB storing email and event data. Features include priority email detection, search, meeting attendance tracking, productivity scoring, dark and light themes, and Chart.js views of 7-day email frequency and meeting hours.",
+    tech: ["React.js", "Vite", "Node.js", "Express.js", "MongoDB", "Chart.js", "Google OAuth 2.0", "Gmail API", "Google Calendar API"],
     github: "https://github.com/KartheekGitty/Gmail-Productivity-Analyzer",
   },
   {
-    title: "Port Mate: Professional Portfolio Builder for Developers",
+    title: "Port Mate: Portfolio Builder for Developers",
     date: "April 2026 – May 2026",
     description:
-      "Built a dynamic portfolio creation platform that enables professionals to showcase their skills, accomplishments and experience through customizable portfolio layouts. Developed an interactive React.js interface with flexible sections for displaying projects, certifications and personal information in an organised manner. Connected the frontend with a Laravel-powered backend to ensure reliable data processing, smooth content management and efficient performance. Improved user convenience by introducing responsive web design, resume download support and quick access to external project links.",
-    tech: ["React.js", "Laravel", "PHP", "Blade", "JavaScript", "CSS", "MySQL"],
+      "Built a responsive portfolio platform with a React.js frontend and Laravel REST API backend. Six API endpoints and four MySQL tables manage portfolios, sections, projects, and skills, including proficiency levels; project showcases support images, GitHub links, and live demos. Deployed on Vercel, the site measured 2.12 s Largest Contentful Paint and 0.00 Cumulative Layout Shift in Chrome DevTools.",
+    tech: ["React.js", "Laravel", "PHP", "JavaScript", "CSS", "MySQL"],
     github: "https://github.com/KartheekGitty/PortMate",
     live: "https://portmate.vercel.app",
   },
@@ -92,7 +92,7 @@ const ProjectsSection = () => (
           viewport={{ once: true }}
           className="mt-8 text-sm text-muted-foreground text-center italic"
         >
-          I have participated in building complete websites involving frontend, backend, and database connectivity.
+          Together, these projects demonstrate experience building REST APIs, integrating third-party services and authentication, working with SQL and NoSQL databases, and developing responsive frontends.
         </motion.p>
       </motion.div>
     </div>
