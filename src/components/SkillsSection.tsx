@@ -1,10 +1,13 @@
 import { motion } from "framer-motion";
 
 const skillCategories = [
-  { title: "Languages", skills: ["Java", "JavaScript", "PHP"] },
-  { title: "Frameworks", skills: ["HTML5", "Tailwind CSS", "Node.js", "React.js", "Express.js"] },
-  { title: "Tools & Platforms", skills: ["MySQL", "MongoDB", "Git", "GitHub", "PostgreSQL", "Postman", "Vercel", "Render"] },
-  { title: "Soft Skills", skills: ["Communication", "Leadership", "Active Listening", "Adaptability"] },
+  { title: "Languages", skills: ["Java", "JavaScript (ES6+)", "PHP", "C++", "SQL"] },
+  { title: "Frontend", skills: ["React.js", "HTML5", "CSS3", "Tailwind CSS", "Vite", "Chart.js", "Responsive Web Design"] },
+  { title: "Backend", skills: ["Node.js", "Express.js", "Laravel", "RESTful APIs", "Google OAuth 2.0", "Session-based Authentication"] },
+  { title: "Databases", skills: ["MySQL", "MongoDB (Mongoose)", "PostgreSQL"] },
+  { title: "Tools/Platforms", skills: ["Git", "GitHub", "Postman", "VS Code", "Chrome DevTools", "Vercel", "Render"] },
+  { title: "Core Concepts", skills: ["Data Structures and Algorithms", "Object-Oriented Programming", "DBMS", "REST API Design", "MVC Architecture"] },
+  { title: "Soft Skills", skills: ["Communication", "Leadership", "Adaptability", "Problem Solving"] },
 ];
 
 const SkillsSection = () => (
